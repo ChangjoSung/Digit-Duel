@@ -15,6 +15,10 @@
 | 버전 범위·완료 조건 | [마일스톤 안내](milestone/README.md) | GitHub Issue·Milestone |
 | 과거 구현·실패·승인 근거 | [기록 보관소](milestone/README.md#과거-기록) · [Notion 보관본](creat2ve/notion-archive/2026-09-16/README.md) | 당시 기록을 보존하며 현재 지시와 구분 |
 
+## Unity 프로젝트
+
+[Digit-Duel-Unity](https://github.com/ChangjoSung/Digit-Duel-Unity)는 접근 권한이 필요한 Unity 개발 저장소입니다. 개발 브랜치는 `milestone/v0.5.0`이며, 프로젝트 루트와 폴더별 용도는 [Unity README](https://github.com/ChangjoSung/Digit-Duel-Unity/blob/milestone/v0.5.0/README.md)에 정리했습니다. 공개 웹 게임은 [demo/](../demo/), 서버는 [server/](../server/), 배포 설정은 [render.yaml](../render.yaml)에서 관리합니다.
+
 ## 저장소 파일 트리
 
 ```text

@@ -1,5 +1,7 @@
 # Roblox 작업자 안내 — 2026-09-11 바뀐 버전·브랜치 정책
 
+> #411 이후 아래 내용은 당시 Roblox 작업 기록입니다. 당시 브랜치 tip은 [고정 커밋](https://github.com/ChangjoSung/Digit-Duel/tree/dda7b3c137676abc0ab6a36b042c36a6bdd21403)이며 보관 브랜치는 `milestone/v0.5.0-archive-roblox`입니다. 아래의 옛 브랜치 명령은 현재 작업에 사용하지 않습니다.
+
 > **한 장 요약**: Roblox 포팅의 **버전이 `v0.4.6` → `v0.5.0` 으로 바뀌었고**, 이제 작업은 `dev` 가 아니라 **`milestone/v0.5.0` 트랙 브랜치**로 병합합니다. 지금까지 올린 코드는 그대로 살아 있습니다 — **다시 작업할 것은 없습니다.**
 
 이 문서는 [#118 Roblox 포팅](https://github.com/ChangjoSung/Digit-Duel/issues/118)을 담당하는 [이욱채(lee775)](https://github.com/lee775)님을 위한 안내입니다. 2026-09-11 CJ 승인([#169](https://github.com/ChangjoSung/Digit-Duel/issues/169))으로 저장소 전체의 버전 체계와 브랜치 흐름이 바뀌었습니다.

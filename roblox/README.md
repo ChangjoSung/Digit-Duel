@@ -1,5 +1,7 @@
 # Digit Dual — Roblox 포팅 (Phase 3: 3D 로비 · 보드게임 창 · AI 봇)
 
+> #411 이후 아래 내용은 당시 Roblox 작업 기록입니다. 당시 브랜치 tip은 [고정 커밋](https://github.com/ChangjoSung/Digit-Duel/tree/dda7b3c137676abc0ab6a36b042c36a6bdd21403)이며 보관 브랜치는 `milestone/v0.5.0-archive-roblox`입니다. 아래의 옛 브랜치 명령은 현재 작업에 사용하지 않습니다.
+
 > ## ⚠️ 2026-09-11 버전·브랜치 정책 변경 — 작업 전에 반드시 읽어 주세요
 >
 > **버전이 `v0.4.6` → `v0.5.0` 으로 바뀌었고, 작업 브랜치는 `dev` 가 아니라 `milestone/v0.5.0` 입니다.**

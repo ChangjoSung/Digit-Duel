@@ -109,7 +109,7 @@ Google 로그인·로비 상점·채팅은 잠겨 있고, 도전! 왕국 대전�
 
 ## 저장소 구조
 
-[개발자 문서·전체 파일 트리](docs/README.md) · [기여·PR·CI](CONTRIBUTING.md)
+[개발자 문서·전체 파일 트리](docs/README.md) · [비공개 Unity 프로젝트](https://github.com/ChangjoSung/Digit-Duel-Unity) · [기여·PR·CI](CONTRIBUTING.md)
 
 ~~~
 demo/               웹 게임과 게임 자산
