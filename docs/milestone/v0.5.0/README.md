@@ -1,5 +1,7 @@
 # v0.5.0 — Roblox 포팅
 
+> #411 이후 아래 내용은 당시 Roblox 작업 기록입니다. 당시 브랜치 tip은 [고정 커밋](https://github.com/ChangjoSung/Digit-Duel/tree/dda7b3c137676abc0ab6a36b042c36a6bdd21403)이며 보관 브랜치는 `milestone/v0.5.0-archive-roblox`입니다. 아래의 옛 브랜치 명령은 현재 작업에 사용하지 않습니다.
+
 [Milestone 12](https://github.com/ChangjoSung/Digit-Duel/milestone/12) · **진행 중 · 미출시**
 
 > **⚠️ 담당 작업자(별도 개발자)는 [Roblox 작업자 안내](../../roblox/BRANCH-POLICY.md)를 먼저 읽는다.**

@@ -111,7 +111,7 @@ Two things to keep in mind when you change what CI covers.
 
 Branch protection is enabled on `main`, `dev`, and the active milestone branches: pull requests are required,
 force pushes and deletion are disabled, conversations must be resolved, and
-the six checks above must pass on an up-to-date branch. `milestone/v0.6.0` also
+the six checks above must pass on an up-to-date branch. `milestone/v0.5.0` also
 requires its Unity check (F). Checks are bound to
 the GitHub Actions app (ID 15368), and administrators are subject to the same
 rules. GitHub's required approval count is zero; the independent Saturn review
