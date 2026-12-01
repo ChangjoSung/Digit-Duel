@@ -6,7 +6,7 @@
 
 | 하려는 일 | 먼저 읽을 곳 | 편집 책임·정본 |
 | --- | --- | --- |
-| 프로젝트 인수·업무 확인 | [AGENTS.md](../AGENTS.md) → [회사 운영 안내](creat2ve/README.md) | Mercury PM · 회사 Obsidian의 프로젝트 운영 노트 |
+| 프로젝트 인수·업무 확인 | [AGENTS.md](../AGENTS.md) → [회사 운영 안내](creat2ve/README.md) | Mercury PM · SECOND-BRAIN의 Digit-Duel 프로젝트 보드 |
 | 게임 규칙·싱글 플레이 기획 | [회사 문서 트리](creat2ve/README.md#회사-vault-문서-트리) | Venus · PLAN 지정 노트 |
 | 아트·UI 시각 계약 | [회사 문서 트리](creat2ve/README.md#회사-vault-문서-트리) | Earth · ART 지정 노트 |
 | 웹 화면·클라이언트·개발 도구 | [도구 실행](../tools/README.md) · [게임 검사](../demo/test/README.md) | Mars · CLIENT_TOOLING 지정 노트와 실제 코드 |
@@ -43,7 +43,7 @@ Digit-Duel/
 
 ## 정본과 열람 문서
 
-회사 Vault의 **`Org Chart and R&R.md`**가 소유자 목록, **`Projects/Digit Duel.md`**가 프로젝트 운영 진입점입니다. 지정 부서 노트에서 전문 내용을 편집합니다. [운영 HTML](creat2ve/CHANGJO_GAMES_ORG_RNR.html)은 두 원본에서 생성한 열람 출력입니다.
+Digit-Duel 운영 문서의 정본은 Obsidian **SECOND-BRAIN**입니다. 프로젝트 보드에서 담당 부서 문서를 찾고, #411의 저장소 운영 결정은 Mercury의 `411 저장소 운영 결정` 노트에서 확인합니다. [운영 HTML](creat2ve/CHANGJO_GAMES_ORG_RNR.html)은 이전 운영 문서에서 생성한 열람본입니다.
 
 [worker-models.json](creat2ve/worker-models.json)은 모델·effort의 기계 원본입니다. Issue·AC·공식 종결은 GitHub, 구현은 Git, 검사는 실행 결과·CI, 실제 배포는 Render를 확인합니다. 검색 결과·과거 보고·이 길잡이를 현재 상태의 별도 원장으로 사용하지 않습니다.
 
